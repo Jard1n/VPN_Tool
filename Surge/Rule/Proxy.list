@@ -1,4 +1,4 @@
-# Main total line 645 
+# Main total line 648 
 # ------------------------------------------
 DOMAIN,69shuba.cx
 DOMAIN,ea-api.arkoselabs.com
@@ -243,6 +243,7 @@ DOMAIN-SUFFIX,hltv.org
 DOMAIN-SUFFIX,hockeyapp.net
 DOMAIN-SUFFIX,hostloc.com
 DOMAIN-SUFFIX,hostloc.net
+DOMAIN-SUFFIX,idcflare.com
 DOMAIN-SUFFIX,ikuncode.cc
 DOMAIN-SUFFIX,imdb
 DOMAIN-SUFFIX,imdb.com
@@ -272,6 +273,7 @@ DOMAIN-SUFFIX,jevusers.com
 DOMAIN-SUFFIX,jitpack.io
 DOMAIN-SUFFIX,jp
 DOMAIN-SUFFIX,kelee.one
+DOMAIN-SUFFIX,kick.com
 DOMAIN-SUFFIX,kindle.com
 DOMAIN-SUFFIX,kindleoasis.com
 DOMAIN-SUFFIX,kindleoasis.org
@@ -319,6 +321,7 @@ DOMAIN-SUFFIX,mwmwebapis.com
 DOMAIN-SUFFIX,mypikpak.com
 DOMAIN-SUFFIX,netify.ai
 DOMAIN-SUFFIX,network
+DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,nextdns.io
 DOMAIN-SUFFIX,nintendo-europe.com
 DOMAIN-SUFFIX,nintendo.be
