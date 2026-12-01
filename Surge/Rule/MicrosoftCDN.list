@@ -10,9 +10,9 @@
 # This file contains data from:
 #   - https://github.com/felixonmars/dnsmasq-china-list
 #
-# $content-hash-v1$:K4RzL6JCO8505qjgAo7UXMOgd0_ar8hN8OC2pLZUhX0$
+# $content-hash-v1$:eq8M8Ve0COOUX7jpzn9cRAaf-9SuYeV6DFpMYqlMr3g$
 #########################################
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,sdx.microsoft.com
 DOMAIN,res.cdn.office.net
 DOMAIN,res-1.cdn.office.net

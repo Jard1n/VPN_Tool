@@ -10,9 +10,9 @@
 # Data from:
 #  - https://github.com/felixonmars/dnsmasq-china-list
 #
-# $content-hash-v1$:pUX5ClynVnEYl9Bkv3QcQDuTNLL3yukqR1X-QKxNNpg$
+# $content-hash-v1$:hVhKyHodrEv66gVcQDBuONnfIuS7zOH6RGXldH8gE7E$
 #########################################
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,xp.apple.com
 DOMAIN-SUFFIX,cds.apple.com
 DOMAIN-SUFFIX,cl1.apple.com
