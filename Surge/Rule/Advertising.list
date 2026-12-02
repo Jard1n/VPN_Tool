@@ -2333,7 +2333,6 @@ DOMAIN-SUFFIX,p2pchunk-table.douyucdn.cn
 DOMAIN-SUFFIX,p2plive-ali.douyucdn.cn
 DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
-DOMAIN-SUFFIX,p3-tt.byteimg.com
 DOMAIN-SUFFIX,p3p.yahoo.com
 DOMAIN-SUFFIX,pagead-tpc.l.google.com
 DOMAIN-SUFFIX,pagead.google.com
@@ -3669,6 +3668,7 @@ IP-CIDR,153.3.3.226/32,no-resolve
 IP-CIDR,154.199.255.184/32,no-resolve
 IP-CIDR,154.204.32.99/32,no-resolve
 IP-CIDR,154.223.16.232/32,no-resolve
+IP-CIDR,154.7.80.158/32,no-resolve
 IP-CIDR,156.233.32.123/32,no-resolve
 IP-CIDR,156.245.23.49/32,no-resolve
 IP-CIDR,157.90.183.248/32,no-resolve
