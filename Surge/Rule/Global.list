@@ -1,4 +1,4 @@
-# Main total line 24548 
+# Main total line 24547 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -49,7 +49,7 @@ DOMAIN,medone-education.thieme.com
 DOMAIN,merchant-rating.alibaba.com
 DOMAIN,muse.jhu.edu
 DOMAIN,nbbb1bb7.pmhcjk.com
-DOMAIN,ntp-c.colorado.edu
+DOMAIN,ntp.ufe.cz
 DOMAIN,ntp0.ntp-servers.net
 DOMAIN,ntp1.ntp-servers.net
 DOMAIN,ntp2.ntp-servers.net
@@ -84,10 +84,8 @@ DOMAIN,sub.store
 DOMAIN,surrit.com
 DOMAIN,surrit.mrstcdn.store
 DOMAIN,tagcdnsub.work
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
+DOMAIN,time.smg.gov.mo
+DOMAIN,time.ufe.cz
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,widgets.stripst.com
 DOMAIN,wrds-www.wharton.upenn.edu
@@ -15714,7 +15712,6 @@ DOMAIN-SUFFIX,ntl.fyi
 DOMAIN-SUFFIX,ntp.nat.ms
 DOMAIN-SUFFIX,ntp.nic.cz
 DOMAIN-SUFFIX,ntp.se
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp1.wakwak.com
 DOMAIN-SUFFIX,ntp2.wakwak.com
 DOMAIN-SUFFIX,ntrfun.com
@@ -17703,6 +17700,8 @@ DOMAIN-SUFFIX,qutebrowser.org
 DOMAIN-SUFFIX,qvodzy.org
 DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
