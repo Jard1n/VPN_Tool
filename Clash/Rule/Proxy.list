@@ -1,7 +1,6 @@
-# Main total line 645 
+# Main total line 646 
 # ------------------------------------------
 DOMAIN,69shuba.cx
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ea-api.arkoselabs.com
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,eacommerce.akamaized.net
@@ -64,6 +63,7 @@ DOMAIN-SUFFIX,apache.org
 DOMAIN-SUFFIX,apigee.com
 DOMAIN-SUFFIX,app-measurement.net
 DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,archive.ph
 DOMAIN-SUFFIX,aspnetcdn.com
 DOMAIN-SUFFIX,au
 DOMAIN-SUFFIX,autodraw.com
@@ -565,6 +565,7 @@ DOMAIN-SUFFIX,xboxgamestudios.com
 DOMAIN-SUFFIX,xboxlive.com
 DOMAIN-SUFFIX,xboxservice.com
 DOMAIN-SUFFIX,xboxservices.com
+DOMAIN-SUFFIX,xdaforums.com
 DOMAIN-SUFFIX,xn--9kr7l.com
 DOMAIN-SUFFIX,xn--9trs65b.com
 DOMAIN-SUFFIX,xn--flw351e.com

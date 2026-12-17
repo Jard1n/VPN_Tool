@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - Microsoft CDN
-# Size: 50
+# Size: 49
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -10,9 +10,8 @@
 # This file contains data from:
 #   - https://github.com/felixonmars/dnsmasq-china-list
 #
-# $content-hash-v1$:o2NFnfSbgkrFX1WxP-ANUpagpwLHYOx8CYDasok_3S4$
+# $content-hash-v1$:j3Tc5119Tj5yrlieYZsekl2Fd6EtmtHxxlALVuDMmwA$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,sdx.microsoft.com
 DOMAIN,res.cdn.office.net
 DOMAIN,res-1.cdn.office.net
