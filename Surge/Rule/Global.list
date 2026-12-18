@@ -1,4 +1,4 @@
-# Main total line 24556 
+# Main total line 24592 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -10,6 +10,7 @@ DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
 DOMAIN,bbs.boingboing.net
 DOMAIN,beck-online.beck.de
+DOMAIN,browser-intake-datadoghq.com
 DOMAIN,bybit.ada.support
 DOMAIN,cbsi.live.ott.irdeto.com
 DOMAIN,cbsplaylistserver.aws.syncbak.com
@@ -908,7 +909,11 @@ DOMAIN-SUFFIX,adorevids.com
 DOMAIN-SUFFIX,adporn.cc
 DOMAIN-SUFFIX,adpornu.xyz
 DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN-SUFFIX,adsense.com
+DOMAIN-SUFFIX,adsensecustomsearchads.com
+DOMAIN-SUFFIX,adsenseformobileapps.com
+DOMAIN-SUFFIX,adsgram.ai
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net
 DOMAIN-SUFFIX,adskeng.net
@@ -979,6 +984,10 @@ DOMAIN-SUFFIX,adventofcode.com
 DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,advertfan.com
 DOMAIN-SUFFIX,advertisercommunity.com
+DOMAIN-SUFFIX,advertiserscommunity.com
+DOMAIN-SUFFIX,adwords-community.com
+DOMAIN-SUFFIX,adwords.com
+DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,ae.org
 DOMAIN-SUFFIX,aebn.com
@@ -1717,6 +1726,8 @@ DOMAIN-SUFFIX,apole.com
 DOMAIN-SUFFIX,apornotube.net
 DOMAIN-SUFFIX,aporntv.com
 DOMAIN-SUFFIX,apornvideo.com
+DOMAIN-SUFFIX,app-ads-services.com
+DOMAIN-SUFFIX,app-analytics-services-att.com
 DOMAIN-SUFFIX,app-analytics-services.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,app-measurement-cn.com
@@ -3387,6 +3398,7 @@ DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
 DOMAIN-SUFFIX,bing123.com
+DOMAIN-SUFFIX,bingads.com
 DOMAIN-SUFFIX,bingagencyawards.com
 DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,bingapistatistics.com
@@ -4164,6 +4176,7 @@ DOMAIN-SUFFIX,bronto.com
 DOMAIN-SUFFIX,brookings.edu
 DOMAIN-SUFFIX,brotli.org
 DOMAIN-SUFFIX,brourou.com
+DOMAIN-SUFFIX,browser.events.data.msn.cn
 DOMAIN-SUFFIX,browser.run
 DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,browserleaks.org
@@ -5103,6 +5116,7 @@ DOMAIN-SUFFIX,cla-assistant.io
 DOMAIN-SUFFIX,clamwin.com
 DOMAIN-SUFFIX,claravenger.com
 DOMAIN-SUFFIX,clarionproject.org
+DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,clash.com
 DOMAIN-SUFFIX,clashmi.app
@@ -6584,6 +6598,8 @@ DOMAIN-SUFFIX,doub.io
 DOMAIN-SUFFIX,doubibackup.com
 DOMAIN-SUFFIX,doubiyunbackup.com
 DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,doubleclick.cn
+DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,doublethinklab.org
 DOMAIN-SUFFIX,doubmirror.cf
@@ -11186,6 +11202,7 @@ DOMAIN-SUFFIX,iloveimg.com
 DOMAIN-SUFFIX,iloveinterracial.com
 DOMAIN-SUFFIX,ilovelongtoes.com
 DOMAIN-SUFFIX,ilovexs.com
+DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,im.tv
 DOMAIN-SUFFIX,imac-apple.com
 DOMAIN-SUFFIX,imac-applecomputer.com
@@ -12730,6 +12747,7 @@ DOMAIN-SUFFIX,laby.net
 DOMAIN-SUFFIX,lacomics.org
 DOMAIN-SUFFIX,ladbrokes.com
 DOMAIN-SUFFIX,ladies.com
+DOMAIN-SUFFIX,ladsp.com
 DOMAIN-SUFFIX,ladybaba.net
 DOMAIN-SUFFIX,ladyboygold.com
 DOMAIN-SUFFIX,ladyboypornonly.com
@@ -13921,6 +13939,7 @@ DOMAIN-SUFFIX,microsoft.vn
 DOMAIN-SUFFIX,microsoft365.com
 DOMAIN-SUFFIX,microsoftaccountguard.com
 DOMAIN-SUFFIX,microsoftadc.com
+DOMAIN-SUFFIX,microsoftads.com
 DOMAIN-SUFFIX,microsoftadvertising.com
 DOMAIN-SUFFIX,microsoftadvertisingregionalawards.com
 DOMAIN-SUFFIX,microsoftaffiliates.com
@@ -14347,6 +14366,7 @@ DOMAIN-SUFFIX,mobilepornmovies.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,mobilevrxxx.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,mobmyanmar.com
 DOMAIN-SUFFIX,moby.to
 DOMAIN-SUFFIX,mobypicture.com
@@ -14645,6 +14665,7 @@ DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
 DOMAIN-SUFFIX,ms4dre.com
 DOMAIN-SUFFIX,msa-it.org
+DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,mschallenge2018.com
 DOMAIN-SUFFIX,msdn.com
@@ -14784,6 +14805,7 @@ DOMAIN-SUFFIX,my903.com
 DOMAIN-SUFFIX,my9nj.com
 DOMAIN-SUFFIX,myaccountglobalcash.com
 DOMAIN-SUFFIX,myactimes.com
+DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,myamateurgirls.net
 DOMAIN-SUFFIX,myamateurtv.com
 DOMAIN-SUFFIX,myanimelist.net
@@ -15141,6 +15163,7 @@ DOMAIN-SUFFIX,neiworks.com
 DOMAIN-SUFFIX,nejm.org
 DOMAIN-SUFFIX,nekoslovakia.net
 DOMAIN-SUFFIX,nekoxxx.com
+DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,nemesis2.qx.net
 DOMAIN-SUFFIX,nenastran.com
 DOMAIN-SUFFIX,nenitas.club
@@ -16111,6 +16134,7 @@ DOMAIN-SUFFIX,op.gg
 DOMAIN-SUFFIX,op7979.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openamt.com
@@ -17704,6 +17728,7 @@ DOMAIN-SUFFIX,qutebrowser.org
 DOMAIN-SUFFIX,qvodzy.org
 DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
+DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
@@ -18400,6 +18425,8 @@ DOMAIN-SUFFIX,sambaporno.com
 DOMAIN-SUFFIX,sambhota.org
 DOMAIN-SUFFIX,samsung
 DOMAIN-SUFFIX,samsung.com
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
 DOMAIN-SUFFIX,samsungapps.com
 DOMAIN-SUFFIX,samsungcloud.com
 DOMAIN-SUFFIX,samsungconsent.com
@@ -18671,6 +18698,7 @@ DOMAIN-SUFFIX,services-apple.net
 DOMAIN-SUFFIX,services-exchange.com
 DOMAIN-SUFFIX,serviceshp.com
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,serviporno.com
 DOMAIN-SUFFIX,sesawe.net
 DOMAIN-SUFFIX,sesawe.org
@@ -19342,6 +19370,7 @@ DOMAIN-SUFFIX,socailcam.com
 DOMAIN-SUFFIX,socalbmw.com
 DOMAIN-SUFFIX,soccerfanz.com.my
 DOMAIN-SUFFIX,soccermatchpass.com
+DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,social
 DOMAIN-SUFFIX,social.com
 DOMAIN-SUFFIX,social.edu.ci
@@ -20141,6 +20170,7 @@ DOMAIN-SUFFIX,t35.com
 DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,t91y.com
 DOMAIN-SUFFIX,taa-usa.org
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,tableau.com
 DOMAIN-SUFFIX,tablesgenerator.com
 DOMAIN-SUFFIX,taboola.com
@@ -21145,6 +21175,7 @@ DOMAIN-SUFFIX,tubegals.com
 DOMAIN-SUFFIX,tubeislam.com
 DOMAIN-SUFFIX,tubelombia.net
 DOMAIN-SUFFIX,tubemature.tv
+DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,tubemovies4k.com
 DOMAIN-SUFFIX,tubeorigin.com
 DOMAIN-SUFFIX,tubepatrol.org
@@ -22699,6 +22730,8 @@ DOMAIN-SUFFIX,websnapr.com
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webtype.com
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,webwarper.net
 DOMAIN-SUFFIX,webworkerdaily.com
 DOMAIN-SUFFIX,wechatlawsuit.com
@@ -23760,6 +23793,7 @@ DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yaddal.tv
 DOMAIN-SUFFIX,yadi.sk
 DOMAIN-SUFFIX,yadori.club
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yaeby.info
 DOMAIN-SUFFIX,yaeby.pro
 DOMAIN-SUFFIX,yahoo
@@ -23929,10 +23963,12 @@ DOMAIN-SUFFIX,yandexcloud.net
 DOMAIN-SUFFIX,yandexcom.net
 DOMAIN-SUFFIX,yandexdataschool.com
 DOMAIN-SUFFIX,yandexgo.com
+DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yandexwebcache.net
 DOMAIN-SUFFIX,yang-1989.xyz
 DOMAIN-SUFFIX,yanghengjun.com
 DOMAIN-SUFFIX,yangjianli.com
+DOMAIN-SUFFIX,yango-ads.com
 DOMAIN-SUFFIX,yango-b2b.com
 DOMAIN-SUFFIX,yango-team.com
 DOMAIN-SUFFIX,yango-tech.com
