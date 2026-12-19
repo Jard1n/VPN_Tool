@@ -1,4 +1,4 @@
-# Main total line 4271 
+# Main total line 4275 
 # ------------------------------------------
 AND,((IP-CIDR,101.126.58.201/32,no-resolve),(DST-PORT,6443))
 AND,((IP-CIDR,110.249.199.75/32,no-resolve),(DST-PORT,6443))
@@ -162,6 +162,7 @@ DOMAIN,ddacn6pr5v0tl.cloudfront.net
 DOMAIN,dig.bdurl.net
 DOMAIN,dispatcher.360in.com
 DOMAIN,dm.bytedance.com
+DOMAIN,dm.wo.com.cn
 DOMAIN,dns.alidns.com
 DOMAIN,dns.jd.com
 DOMAIN,dns.weixin.qq.com.cn
@@ -359,6 +360,7 @@ DOMAIN,track.tiara.kakao.com
 DOMAIN,tracking.intl.miui.com
 DOMAIN,trk.pinterest.com
 DOMAIN,tunion-api.m.taobao.com
+DOMAIN,typdm.tydevice.com
 DOMAIN,union.macoms.la
 DOMAIN,upload.luckyorange.net
 DOMAIN,ups.ksmobile.net
@@ -383,6 +385,7 @@ DOMAIN,yt-adp.nosdn.127.net
 DOMAIN,yt-adp.ws.126.net
 DOMAIN,zgsdk.zhugeio.com
 DOMAIN,zhanzhang.toutiao.com
+DOMAIN,zzhc.vnet.cn
 DOMAIN-SUFFIX,09mk.cn
 DOMAIN-SUFFIX,1.letvlive.com
 DOMAIN-SUFFIX,1.win7china.com
@@ -1565,6 +1568,7 @@ DOMAIN-SUFFIX,frozenpayerpregnant.com
 DOMAIN-SUFFIX,funnull.com
 DOMAIN-SUFFIX,funnull01.vip
 DOMAIN-SUFFIX,fxgate.baidu.com
+DOMAIN-SUFFIX,fxltsbl.com
 DOMAIN-SUFFIX,fyber.com
 DOMAIN-SUFFIX,fz.letv.com
 DOMAIN-SUFFIX,g-adnet.hiaiabc.com
