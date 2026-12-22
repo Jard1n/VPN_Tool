@@ -152,6 +152,7 @@
         "dig.bdurl.net",
         "dispatcher.360in.com",
         "dm.bytedance.com",
+        "dm.wo.com.cn",
         "dns.alidns.com",
         "dns.jd.com",
         "dns.weixin.qq.com.cn",
@@ -349,6 +350,7 @@
         "tracking.intl.miui.com",
         "trk.pinterest.com",
         "tunion-api.m.taobao.com",
+        "typdm.tydevice.com",
         "union.macoms.la",
         "upload.luckyorange.net",
         "ups.ksmobile.net",
@@ -372,7 +374,8 @@
         "yt-adp.nosdn.127.net",
         "yt-adp.ws.126.net",
         "zgsdk.zhugeio.com",
-        "zhanzhang.toutiao.com"
+        "zhanzhang.toutiao.com",
+        "zzhc.vnet.cn"
       ]
     },
     {
@@ -1643,6 +1646,7 @@
         "funnull.com",
         "funnull01.vip",
         "fxgate.baidu.com",
+        "fxltsbl.com",
         "fyber.com",
         "fz.letv.com",
         "g-adnet.hiaiabc.com",
