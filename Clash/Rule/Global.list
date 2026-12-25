@@ -1,9 +1,10 @@
-# Main total line 24634 
+# Main total line 24637 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,agb9r0ad.qllfkl.com
 DOMAIN,api.acaisbest.shop
+DOMAIN,api.rc-backup.com
 DOMAIN,api.stentvessel.top
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
@@ -3383,6 +3384,7 @@ DOMAIN-SUFFIX,binance.org
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
@@ -6113,6 +6115,7 @@ DOMAIN-SUFFIX,delltechcenter.com
 DOMAIN-SUFFIX,delltechnologies.com
 DOMAIN-SUFFIX,delltechnologiescapital.com
 DOMAIN-SUFFIX,delltechnologiesworld.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,delvenetworks.com
 DOMAIN-SUFFIX,demandbase.com
 DOMAIN-SUFFIX,demandware.com
