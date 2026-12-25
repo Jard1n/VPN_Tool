@@ -1,4 +1,4 @@
-# Main total line 24637 
+# Main total line 24621 
 # ------------------------------------------
 DOMAIN,1password.drift.click
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -30,7 +30,6 @@ DOMAIN,dy.tagsub.net
 DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,firstsearch.oclc.org
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
-DOMAIN,gog.salesmanago.com
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,holoxx.f5.si
 DOMAIN,hpstore.corpmerchandise.com
@@ -84,6 +83,7 @@ DOMAIN,sakuracat.link
 DOMAIN,son.zhiaon.top
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,sub.store
+DOMAIN,supercell.helpshift.com
 DOMAIN,surrit.com
 DOMAIN,surrit.mrstcdn.store
 DOMAIN,tagcdnsub.work
@@ -2762,7 +2762,6 @@ DOMAIN-SUFFIX,battleforcecomix.com
 DOMAIN-SUFFIX,battlefront2.com
 DOMAIN-SUFFIX,battlefrontii.com
 DOMAIN-SUFFIX,battlelog.com
-DOMAIN-SUFFIX,battlenet.com
 DOMAIN-SUFFIX,battleye.com
 DOMAIN-SUFFIX,bayareabmw.com
 DOMAIN-SUFFIX,bayvoice.net
@@ -3519,7 +3518,6 @@ DOMAIN-SUFFIX,blinkx.com
 DOMAIN-SUFFIX,blinw.com
 DOMAIN-SUFFIX,blip.tv
 DOMAIN-SUFFIX,blizzard.com
-DOMAIN-SUFFIX,blizzard.net
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blockchain.com
 DOMAIN-SUFFIX,blockchair.com
@@ -3621,6 +3619,7 @@ DOMAIN-SUFFIX,bluffyporn.com
 DOMAIN-SUFFIX,blurams.app
 DOMAIN-SUFFIX,blurams.com
 DOMAIN-SUFFIX,blylq.buzz
+DOMAIN-SUFFIX,blz-contentstack.com
 DOMAIN-SUFFIX,bmdru.com
 DOMAIN-SUFFIX,bmfinn.com
 DOMAIN-SUFFIX,bmia.org
@@ -5886,7 +5885,6 @@ DOMAIN-SUFFIX,daum.net
 DOMAIN-SUFFIX,daumcdn.net
 DOMAIN-SUFFIX,daumkakao.io
 DOMAIN-SUFFIX,daumpcbang.com
-DOMAIN-SUFFIX,daumpotplayer.com
 DOMAIN-SUFFIX,david-kilgour.com
 DOMAIN-SUFFIX,david-laserscanner.com
 DOMAIN-SUFFIX,dawangidc.com
@@ -7346,6 +7344,9 @@ DOMAIN-SUFFIX,eotarchive.org
 DOMAIN-SUFFIX,epac.to
 DOMAIN-SUFFIX,epicbrowser.com
 DOMAIN-SUFFIX,epicevents.gg
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,epicgamescdn.com
 DOMAIN-SUFFIX,epicreads.com
 DOMAIN-SUFFIX,epigeum.com
 DOMAIN-SUFFIX,epikporn.com
@@ -9463,7 +9464,6 @@ DOMAIN-SUFFIX,gofundme.com
 DOMAIN-SUFFIX,gog-services.com
 DOMAIN-SUFFIX,gog-statics.com
 DOMAIN-SUFFIX,gog.com
-DOMAIN-SUFFIX,gog.qtlglb.com
 DOMAIN-SUFFIX,gogalaxy.com
 DOMAIN-SUFFIX,gogettaxi.org
 DOMAIN-SUFFIX,gogle.com
@@ -9991,7 +9991,6 @@ DOMAIN-SUFFIX,hellporno.com
 DOMAIN-SUFFIX,hellven.net
 DOMAIN-SUFFIX,helpeachpeople.com
 DOMAIN-SUFFIX,helplinfen.com
-DOMAIN-SUFFIX,helpshift.com
 DOMAIN-SUFFIX,helpster.de
 DOMAIN-SUFFIX,helpzhuling.org
 DOMAIN-SUFFIX,hembed.com
@@ -12156,7 +12155,6 @@ DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jetbrains.cloud
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,jetbrains.dev
-DOMAIN-SUFFIX,jetbrains.io
 DOMAIN-SUFFIX,jetbrains.net
 DOMAIN-SUFFIX,jetbrains.org
 DOMAIN-SUFFIX,jetbrains.space
@@ -15601,7 +15599,6 @@ DOMAIN-SUFFIX,nintendostore.com
 DOMAIN-SUFFIX,nintendoswitch.com
 DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,nintendoswitchtogether.com
-DOMAIN-SUFFIX,nintendowifi.net
 DOMAIN-SUFFIX,nintendowii.com
 DOMAIN-SUFFIX,ninth.biz
 DOMAIN-SUFFIX,niosii.com
@@ -16892,7 +16889,6 @@ DOMAIN-SUFFIX,po2b.com
 DOMAIN-SUFFIX,pobeda.page
 DOMAIN-SUFFIX,pobieramy.top
 DOMAIN-SUFFIX,pobl-content.com
-DOMAIN-SUFFIX,pocket-image-cache.com
 DOMAIN-SUFFIX,pocketcasts.com
 DOMAIN-SUFFIX,podbean.com
 DOMAIN-SUFFIX,podcast.co
@@ -17320,7 +17316,6 @@ DOMAIN-SUFFIX,postmarkapp.com
 DOMAIN-SUFFIX,postyourgirls.ws
 DOMAIN-SUFFIX,potato.im
 DOMAIN-SUFFIX,potatso.com
-DOMAIN-SUFFIX,potplayer.tv
 DOMAIN-SUFFIX,potvpn.com
 DOMAIN-SUFFIX,poudobnee.com
 DOMAIN-SUFFIX,povpornonly.com
@@ -20451,7 +20446,6 @@ DOMAIN-SUFFIX,terraform.io
 DOMAIN-SUFFIX,terragraph.com
 DOMAIN-SUFFIX,terrapeak.com
 DOMAIN-SUFFIX,tesco.com
-DOMAIN-SUFFIX,tesla-cdn.thron.com
 DOMAIN-SUFFIX,tesla.com
 DOMAIN-SUFFIX,tesla.services
 DOMAIN-SUFFIX,teslaenergy.services
@@ -21440,7 +21434,6 @@ DOMAIN-SUFFIX,txxx1.com
 DOMAIN-SUFFIX,tycool.com
 DOMAIN-SUFFIX,tyler-brown.com
 DOMAIN-SUFFIX,tyms2022.com
-DOMAIN-SUFFIX,tynt.com
 DOMAIN-SUFFIX,typcn.com
 DOMAIN-SUFFIX,typeisbeautiful.com
 DOMAIN-SUFFIX,typekit.com
@@ -21474,7 +21467,6 @@ DOMAIN-SUFFIX,ubereats.com
 DOMAIN-SUFFIX,uberproxy.net
 DOMAIN-SUFFIX,ubertags.com
 DOMAIN-SUFFIX,ubi.com
-DOMAIN-SUFFIX,ubi.li
 DOMAIN-SUFFIX,ubisoft.com
 DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,ublock.org
@@ -23273,14 +23265,12 @@ DOMAIN-SUFFIX,xbox360.co
 DOMAIN-SUFFIX,xbox360.com
 DOMAIN-SUFFIX,xbox360.org
 DOMAIN-SUFFIX,xboxab.com
-DOMAIN-SUFFIX,xboxab.net
 DOMAIN-SUFFIX,xboxgamepass.com
 DOMAIN-SUFFIX,xboxgamestudios.com
 DOMAIN-SUFFIX,xboxlive.com
 DOMAIN-SUFFIX,xboxone.co
 DOMAIN-SUFFIX,xboxone.com
 DOMAIN-SUFFIX,xboxplayanywhere.com
-DOMAIN-SUFFIX,xboxservice.com
 DOMAIN-SUFFIX,xboxservices.com
 DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xboyvids.com
@@ -24265,8 +24255,6 @@ DOMAIN-SUFFIX,za
 DOMAIN-SUFFIX,za77.xyz
 DOMAIN-SUFFIX,zacebook.com
 DOMAIN-SUFFIX,zalmos.com
-DOMAIN-SUFFIX,zalo.me
-DOMAIN-SUFFIX,zaloapp.com
 DOMAIN-SUFFIX,zamimg.com
 DOMAIN-SUFFIX,zannel.com
 DOMAIN-SUFFIX,zaobao.com
@@ -24493,10 +24481,8 @@ DOMAIN-SUFFIX,zzycdz.com
 DOMAIN-KEYWORD,adobe
 DOMAIN-KEYWORD,amazon
 DOMAIN-KEYWORD,blogspot
-DOMAIN-KEYWORD,blz-contentstack
 DOMAIN-KEYWORD,discord
 DOMAIN-KEYWORD,dropbox
-DOMAIN-KEYWORD,epicgames
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
 DOMAIN-KEYWORD,github
