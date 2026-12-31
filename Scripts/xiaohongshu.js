@@ -1,9 +1,9 @@
-// 引用地址：https://rucu6.pages.dev/Scripts/xiaohongshu.js
-// 2026-06-15 15:20
-
+// 修补版：基于 rucu6 的 xiaohongshu.js（2026-06-15 15:20）
+(function () {
 const url = $request.url;
-if (!$response.body) $done({});
-let obj = JSON.parse($response.body);
+if (!$response.body) { $done({}); return; }
+let obj;
+try { obj = JSON.parse($response.body); } catch (e) { $done({}); return; }
 
 if (url.includes("/v1/interaction/comment/video/download")) {
   // 评论区实况照片去水印
@@ -91,10 +91,12 @@ if (url.includes("/v1/interaction/comment/video/download")) {
               };
               newDatas.push(myData);
             }
-            $persistentStore.write(JSON.stringify(newDatas), "redBookLivePhoto"); // 写入持久化存储
           }
         }
       }
+    }
+    if (newDatas.length > 0) {
+      $persistentStore.write(JSON.stringify(newDatas), "redBookLivePhoto"); // 修补：移出循环，只在有数据时写一次
     }
   }
 } else if (url.includes("/v1/note/live_photo/save")) {
@@ -242,8 +244,8 @@ if (url.includes("/v1/interaction/comment/video/download")) {
       } else {
         continue;
       }
-      obj.data = modDatas;
     }
+    obj.data = modDatas; // 修补：原来这行写在 for 循环体里
     $persistentStore.write(JSON.stringify(newDatas), "redBookVideoFeed"); // 普通视频 写入持久化存储
   }
   let videoFeedUnlock = JSON.parse($persistentStore.read("redBookVideoFeedUnlock")); // 禁止保存的视频 读取持久化存储
@@ -266,6 +268,7 @@ if (url.includes("/v1/interaction/comment/video/download")) {
   replaceRedIdWithFmz200(obj.data); // 评论ID格式转换
   let commentLivePhotos = [];
   let commentVideos = [];
+  let livePhotos = [];                       // 修补：原来引用了未声明的 livePhotos
   let note_id = "";
   if (obj?.data?.comments?.length > 0) {
     note_id = obj.data.comments[0].note_id;
@@ -411,10 +414,7 @@ if (url.includes("/v1/interaction/comment/video/download")) {
       } else if (item.hasOwnProperty("card_icon")) {
         // 信息流-带货
         continue;
-      } else if (item.hasOwnProperty("note_attributes")) {
-        // 信息流-带货
-        continue;
-      } else if (item?.note_attributes?.includes("goods")) {
+      } else if (Array.isArray(item?.note_attributes) && item.note_attributes.includes("goods")) {
         // 信息流-商品
         continue;
       } else if (item?.has_related_goods === true) {
@@ -453,8 +453,10 @@ if (url.includes("/v1/interaction/comment/video/download")) {
       }
     }
   }
-  videoFeedUnlock = { gayhub: "rucu6" };
-  $persistentStore.write(JSON.stringify(videoFeedUnlock), "redBookVideoFeedUnlock");
+  // 修补：原来这里每次保存都把 {id,url} 数组覆盖成 {gayhub}，导致连续保存第二次失效
+  if (!videoFeedUnlock) {
+    $persistentStore.write(JSON.stringify({ gayhub: "rucu6" }), "redBookVideoFeedUnlock");
+  }
 } else if (url.includes("/v10/search/notes")) {
   // 搜索结果
   if (obj?.data?.items?.length > 0) {
@@ -462,6 +464,7 @@ if (url.includes("/v1/interaction/comment/video/download")) {
   }
 } else {
   $done({});
+  return;
 }
 
 $done({ body: JSON.stringify(obj) });
@@ -479,19 +482,6 @@ function replaceRedIdWithFmz200(obj) {
       replaceRedIdWithFmz200(obj[key]);
     });
   }
-}
-
-// 实况照片去重函数
-function deduplicateLivePhotos(livePhotos) {
-  const seen = new Map();
-  livePhotos = livePhotos.filter((item) => {
-    if (seen.has(item.videId)) {
-      return false;
-    }
-    seen.set(item.videId, true);
-    return true;
-  });
-  return livePhotos;
 }
 
 // 评论实况照片去重函数
@@ -581,3 +571,4 @@ function extractLivePhotos(pictures, livePhotos, commentId, prefix = "") {
     }
   }
 }
+})();
